@@ -1,0 +1,13 @@
+# SOP document (not part of the code repo)
+Cafe refund SOP.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Environment / OS
+.env
+.DS_Store
